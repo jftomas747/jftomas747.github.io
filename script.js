@@ -1,9 +1,23 @@
 'use strict';
 
 const projects = {
+  crux: {
+    id: 'crux',
+    number: '01',
+    title: 'Crux Sancta',
+    eyebrow: 'Independent Project · Design + Fabrication',
+    url: 'https://jftomas747.github.io/crux-sancta/',
+    description: 'Gloria Deo Sanctissimo. A devotional crucifix combining additive manufacturing, mechanical mounting design, surface finishing, and hand painting.',
+    challenge: 'Create a large devotional crucifix with a refined finish and a practical attachment to a curved wooden cross.',
+    approach: 'Print the segmented PLA+ corpus, bond and finish the seams, install an epoxy-bonded threaded fitting, and hand paint the corpus before assembly with three nails as secondary restraints.',
+    outcome: 'The crucifix was assembled and blessed on December 3, 2026, with permanent installation planned after additional curing.',
+    metrics: [['Corpus height', '~60 cm'], ['Corpus mass', '~1 kg'], ['Wall loops', '5']],
+    tags: ['3D printing', 'PLA+', 'Mechanical design', 'Epoxy bonding', 'Surface finishing', 'Hand painting'],
+    keywords: 'crux sancta crucifix cross additive manufacturing design fabrication threaded fitting devotional'
+  },
   b2: {
     id: 'b2',
-    number: '01',
+    number: '02',
     title: 'B-2 Spirit Composite Model',
     eyebrow: 'ME 318 Lab Upgrade · Composite Manufacturing',
     url: 'https://jftomas747.github.io/b2-spirit-mass-properties/',
@@ -21,7 +35,7 @@ const projects = {
   },
   romi: {
     id: 'romi',
-    number: '02',
+    number: '03',
     title: 'Autonomous Romi Robot',
     eyebrow: 'ME 405 Final Project · Embedded Controls',
     url: 'https://jftomas747.github.io/me405-final-website/',
@@ -39,7 +53,7 @@ const projects = {
   },
   qarm: {
     id: 'qarm',
-    number: '03',
+    number: '04',
     title: 'QArm Tic-Tac-Toe Robot',
     eyebrow: 'ME 423 Final Project · Vision + Robotics',
     url: 'https://jftomas747.github.io/me423_robotics_tictactoe_project/',
@@ -57,7 +71,7 @@ const projects = {
   },
   carrier: {
     id: 'carrier',
-    number: '04',
+    number: '05',
     title: 'Composite Carrier',
     eyebrow: 'Mechanical Engineering Senior Project · Mechanical Design',
     url: 'https://jftomas747.github.io/composite-carrier/',
@@ -391,7 +405,7 @@ function applyFilter(filter, options = {}) {
   const status = document.getElementById('filter-status');
   if (status) {
     if (normalized === 'all') {
-      status.textContent = 'Showing all four projects';
+      status.textContent = 'Showing all five projects';
     } else {
       const activeButton = filterButtons.find((button) => button.dataset.filter === normalized);
       const label = activeButton?.childNodes[0]?.textContent?.trim().toLowerCase() || normalized;

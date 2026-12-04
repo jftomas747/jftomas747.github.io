@@ -2202,3 +2202,16 @@ kbd {
     transform: none !important;
   }
 }
+
+/* Crux Sancta featured project */
+.map-node--crux { top: 0; left: 50%; translate: -50% 0; }
+.system-map:has(.map-node--crux:hover, .map-node--crux:focus-visible) .map-line--crux { opacity: 1; stroke: var(--accent); }
+.project-card--featured { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.project-card--featured .project-card__media { aspect-ratio: auto; height: clamp(320px, 48vw, 560px); }
+.project-card--featured .project-card__media img { object-fit: contain; }
+.project-card--featured .project-card__body { justify-content: center; }
+@media (max-width: 700px) {
+  .project-card--featured { display: flex; }
+  .project-card--featured .project-card__media { height: clamp(360px, 115vw, 560px); }
+  .map-node--crux { top: 29%; }
+}

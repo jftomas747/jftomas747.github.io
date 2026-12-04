@@ -1,7 +1,8 @@
 # John Tomas Engineering Portfolio Hub
 
-A deployment-ready static GitHub Pages site that connects these four project websites:
+A deployment-ready static GitHub Pages site that connects these five project websites:
 
+- Crux Sancta
 - B-2 Spirit Composite Model
 - Autonomous Romi Robot
 - QArm Tic-Tac-Toe Robot

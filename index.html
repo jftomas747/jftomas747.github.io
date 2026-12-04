@@ -15,7 +15,7 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="John Tomas | Engineering Portfolio" />
-  <meta property="og:description" content="Four engineering case studies spanning composites, robotics, controls, and mechanical design." />
+  <meta property="og:description" content="Five engineering case studies spanning composites, robotics, controls, and mechanical design." />
   <meta property="og:url" content="https://jftomas747.github.io/" />
   <meta property="og:image" content="https://jftomas747.github.io/assets/social-card.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -126,16 +126,17 @@
           </div>
 
           <dl class="hero-stats" aria-label="Portfolio summary">
-            <div><dt>4</dt><dd>Featured projects</dd></div>
+            <div><dt>5</dt><dd>Featured projects</dd></div>
             <div><dt>3</dt><dd>Engineering domains</dd></div>
             <div><dt>1</dt><dd>Connected portfolio</dd></div>
           </dl>
         </div>
 
-        <div class="system-map reveal" aria-label="Interactive map of the four featured projects">
+        <div class="system-map reveal" aria-label="Interactive map of the five featured projects">
           <div class="map-orbit map-orbit--outer" aria-hidden="true"></div>
           <div class="map-orbit map-orbit--inner" aria-hidden="true"></div>
           <svg class="map-lines" viewBox="0 0 620 520" preserveAspectRatio="none" aria-hidden="true">
+            <path class="map-line map-line--crux" d="M310 260 L310 65" />
             <path class="map-line map-line--b2" d="M310 260 C245 200 184 136 108 100" />
             <path class="map-line map-line--romi" d="M310 260 C384 205 444 138 516 103" />
             <path class="map-line map-line--qarm" d="M310 260 C384 318 441 382 509 418" />
@@ -147,23 +148,28 @@
             <small>Engineering</small>
           </div>
 
-          <a class="map-node map-node--b2" href="#b2-spirit" data-map-project="b2">
+          <a class="map-node map-node--crux" href="#crux-sancta" data-map-project="crux">
             <span class="map-node__index">01</span>
+            <strong>Crux Sancta</strong>
+            <small>Design + fabrication</small>
+          </a>
+          <a class="map-node map-node--b2" href="#b2-spirit" data-map-project="b2">
+            <span class="map-node__index">02</span>
             <strong>B-2 Spirit</strong>
             <small>Composites</small>
           </a>
           <a class="map-node map-node--romi" href="#romi-robot" data-map-project="romi">
-            <span class="map-node__index">02</span>
+            <span class="map-node__index">03</span>
             <strong>Romi Robot</strong>
             <small>Embedded controls</small>
           </a>
           <a class="map-node map-node--qarm" href="#qarm-tictactoe" data-map-project="qarm">
-            <span class="map-node__index">03</span>
+            <span class="map-node__index">04</span>
             <strong>QArm</strong>
             <small>Vision + robotics</small>
           </a>
           <a class="map-node map-node--carrier" href="#composite-carrier" data-map-project="carrier">
-            <span class="map-node__index">04</span>
+            <span class="map-node__index">05</span>
             <strong>Carrier</strong>
             <small>Mechanical design</small>
           </a>
@@ -183,7 +189,7 @@
         <div class="section-heading reveal">
           <div>
             <p class="eyebrow"><span></span> Project Index</p>
-            <h2 id="projects-title">Four projects. One engineering story.</h2>
+            <h2 id="projects-title">Five projects. One engineering story.</h2>
           </div>
           <p>
             Filter by discipline, open a technical summary, or launch any full project site for detailed documentation, media, and results.
@@ -192,19 +198,42 @@
 
         <div class="filter-row reveal">
           <div class="filter-group" role="group" aria-label="Filter projects by discipline">
-            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span>4</span></button>
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span>5</span></button>
             <button class="filter-button" type="button" data-filter="robotics" aria-pressed="false">Robotics <span>2</span></button>
             <button class="filter-button" type="button" data-filter="composites" aria-pressed="false">Composites <span>1</span></button>
-            <button class="filter-button" type="button" data-filter="design" aria-pressed="false">Mechanical design <span>1</span></button>
+            <button class="filter-button" type="button" data-filter="design" aria-pressed="false">Mechanical design <span>2</span></button>
           </div>
-          <p class="filter-status" id="filter-status" aria-live="polite">Showing all four projects</p>
+          <p class="filter-status" id="filter-status" aria-live="polite">Showing all five projects</p>
         </div>
 
         <div class="projects-grid" id="project-grid">
+          <article class="project-card project-card--featured reveal" id="crux-sancta" data-category="design manufacturing" data-project-card="crux">
+            <div class="project-card__media">
+              <img src="assets/crux-sancta.webp" alt="Two people holding the completed Crux Sancta crucifix" width="865" height="1536" loading="lazy" decoding="async" />
+              <span class="project-card__number" aria-hidden="true">01</span>
+              <span class="project-card__discipline">Design + fabrication</span>
+              <a class="project-card__launch-icon" href="https://jftomas747.github.io/crux-sancta/" target="_blank" rel="noopener noreferrer" aria-label="Open the Crux Sancta project site in a new tab">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+              </a>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta"><span>Independent Project · 2026</span><span>60 cm corpus</span></div>
+              <h3>Crux Sancta</h3>
+              <p>Gloria Deo Sanctissimo. A devotional crucifix combining additive manufacturing, mechanical mounting design, surface finishing, and hand painting.</p>
+              <ul class="tag-list" aria-label="Crux Sancta project skills">
+                <li>3D printing</li><li>Mechanical design</li><li>Epoxy bonding</li><li>Surface finishing</li>
+              </ul>
+              <div class="project-card__actions">
+                <button class="text-button" type="button" data-project-open="crux">View technical summary <span aria-hidden="true">→</span></button>
+                <a href="https://jftomas747.github.io/crux-sancta/" target="_blank" rel="noopener noreferrer">Open project site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
           <article class="project-card project-card--wide reveal" id="b2-spirit" data-category="composites manufacturing" data-project-card="b2">
             <div class="project-card__media">
               <img src="assets/b2-spirit.webp" alt="Finished glossy carbon-fiber B-2 Spirit model on a workbench" width="1600" height="901" loading="lazy" decoding="async" />
-              <span class="project-card__number" aria-hidden="true">01</span>
+              <span class="project-card__number" aria-hidden="true">02</span>
               <span class="project-card__discipline">Composite manufacturing</span>
               <a class="project-card__launch-icon" href="https://jftomas747.github.io/b2-spirit-mass-properties/" target="_blank" rel="noopener noreferrer" aria-label="Open the B-2 Spirit project site in a new tab">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
@@ -227,7 +256,7 @@
           <article class="project-card project-card--tall reveal" id="romi-robot" data-category="robotics controls embedded" data-project-card="romi">
             <div class="project-card__media">
               <img src="assets/romi.webp" alt="Top view of the assembled Romi robot with controller board, sensors, wheels, and wiring" width="1349" height="1600" loading="lazy" decoding="async" />
-              <span class="project-card__number" aria-hidden="true">02</span>
+              <span class="project-card__number" aria-hidden="true">03</span>
               <span class="project-card__discipline">Embedded controls</span>
               <a class="project-card__launch-icon" href="https://jftomas747.github.io/me405-final-website/" target="_blank" rel="noopener noreferrer" aria-label="Open the autonomous Romi project site in a new tab">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
@@ -250,7 +279,7 @@
           <article class="project-card project-card--tall reveal" id="qarm-tictactoe" data-category="robotics vision software" data-project-card="qarm">
             <div class="project-card__media">
               <img src="assets/qarm.webp" alt="Quanser QArm positioned over a tic-tac-toe board with blue and neutral character tokens" width="1600" height="1448" loading="lazy" decoding="async" />
-              <span class="project-card__number" aria-hidden="true">03</span>
+              <span class="project-card__number" aria-hidden="true">04</span>
               <span class="project-card__discipline">Vision + robotics</span>
               <a class="project-card__launch-icon" href="https://jftomas747.github.io/me423_robotics_tictactoe_project/" target="_blank" rel="noopener noreferrer" aria-label="Open the QArm tic-tac-toe project site in a new tab">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
@@ -273,7 +302,7 @@
           <article class="project-card project-card--wide reveal" id="composite-carrier" data-category="design manufacturing verification" data-project-card="carrier">
             <div class="project-card__media">
               <img src="assets/composite-carrier.webp" alt="Composite Carrier verification prototype mounted on a Genie material lift in the composites laboratory" width="621" height="818" loading="lazy" decoding="async" />
-              <span class="project-card__number" aria-hidden="true">04</span>
+              <span class="project-card__number" aria-hidden="true">05</span>
               <span class="project-card__discipline">Mechanical design</span>
               <a class="project-card__launch-icon" href="https://jftomas747.github.io/composite-carrier/" target="_blank" rel="noopener noreferrer" aria-label="Open the Composite Carrier project site in a new tab">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
@@ -307,7 +336,7 @@
 
         <div class="capability-grid">
           <button class="capability-card reveal" type="button" data-filter-jump="design">
-            <span class="capability-card__number">01</span>
+            <span class="capability-card__number">02</span>
             <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 36 24 8l16 28H8Z" /><circle cx="24" cy="27" r="5" /><path d="M24 8v14M8 36l12-6m20 6-12-6" /></svg>
             <h3>Design &amp; verification</h3>
             <p>Mechanisms, requirements, CAD, prototyping, test planning, and iteration around real constraints.</p>
@@ -315,7 +344,7 @@
           </button>
 
           <button class="capability-card reveal" type="button" data-filter-jump="composites">
-            <span class="capability-card__number">02</span>
+            <span class="capability-card__number">03</span>
             <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 14h30v20H9z" /><path d="m9 20 30 14M9 28l15 6m0-20 15 7M16 14v20m16-20v20" /></svg>
             <h3>Advanced manufacturing</h3>
             <p>Composite layup, vacuum bagging, additive manufacturing, finishing, repair, welding, and assembly.</p>
@@ -323,7 +352,7 @@
           </button>
 
           <button class="capability-card reveal" type="button" data-filter-jump="robotics">
-            <span class="capability-card__number">03</span>
+            <span class="capability-card__number">04</span>
             <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="11" y="17" width="26" height="20" rx="5" /><path d="M18 17V9h12v8M7 27h4m26 0h4M18 42v-5m12 5v-5" /><circle cx="19" cy="27" r="2" /><circle cx="29" cy="27" r="2" /></svg>
             <h3>Robotics &amp; controls</h3>
             <p>Sensors, embedded software, finite-state machines, closed-loop control, estimation, vision, and autonomy.</p>
@@ -352,7 +381,7 @@
           <p class="eyebrow"><span></span> About this portfolio</p>
           <h2 id="about-title">Engineering documented as a process, not just a final result.</h2>
           <p>
-            These linked case studies bring together project work from Cal Poly laboratories and engineering courses. Each site traces the path from problem definition through design decisions, fabrication or implementation, testing, and final outcomes.
+            These linked case studies bring together project work from Cal Poly laboratories, engineering courses, and independent projects. Each site traces the path from problem definition through design decisions, fabrication or implementation, testing, and final outcomes.
           </p>
           <p>
             The common thread is systems thinking: understanding how mechanical hardware, materials, sensors, controls, software, and operators interact—and turning that understanding into working prototypes.
@@ -374,7 +403,7 @@
           <span class="brand-copy"><strong>John Tomas</strong><span>Mechanical Engineering Portfolio</span></span>
         </a>
       </div>
-      <p>Four project sites, connected in one place.</p>
+      <p>Five project sites, connected in one place.</p>
       <div class="footer-links">
         <a href="#projects">Projects</a>
         <a href="https://github.com/jftomas747" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
