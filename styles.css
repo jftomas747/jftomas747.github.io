@@ -2246,3 +2246,29 @@ kbd {
   .hero-portrait { width: 100px; }
   .hero-profile-copy h1 { font-size: 2rem; }
 }
+
+/* Compact hero identity and square portrait */
+.hero-profile { gap: clamp(12px, 2vw, 22px); }
+.hero-portrait {
+  width: clamp(88px, 30%, 160px);
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+  object-position: center 35%;
+}
+.hero-profile-copy { flex: 1; min-width: 0; container-type: inline-size; }
+.hero-profile-copy #hero-title {
+  font-size: clamp(1rem, 12cqi, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+}
+.hero-profile-copy .hero-profession {
+  font-size: clamp(0.8rem, 6cqi, 1.15rem);
+  margin-top: 8px;
+}
+@media (max-width: 360px) {
+  .hero-profile { gap: 10px; }
+  .hero-portrait { width: 72px; }
+  .hero-profile-copy #hero-title { font-size: min(12cqi, 1.25rem); }
+}
