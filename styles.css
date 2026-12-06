@@ -2215,3 +2215,34 @@ kbd {
   .project-card--featured .project-card__media { height: clamp(360px, 115vw, 560px); }
   .map-node--crux { top: 29%; }
 }
+
+
+/* Homepage personal portrait */
+.hero-profile {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 3vw, 28px);
+}
+.hero-portrait {
+  width: clamp(112px, 15vw, 220px);
+  height: auto;
+  flex-shrink: 0;
+  border-radius: 16px;
+  display: block;
+}
+.hero-profile-copy { min-width: 0; }
+.hero-profile-copy h1 {
+  font-size: clamp(2.2rem, 4vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.055em;
+}
+.hero-profession {
+  margin: 12px 0 0;
+  color: var(--muted-strong);
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+}
+@media (max-width: 420px) {
+  .hero-profile { gap: 14px; }
+  .hero-portrait { width: 100px; }
+  .hero-profile-copy h1 { font-size: 2rem; }
+}
