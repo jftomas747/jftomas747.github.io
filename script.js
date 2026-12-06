@@ -11,7 +11,7 @@ const projects = {
     challenge: 'Create a large devotional crucifix with a refined finish and a practical attachment to a curved wooden cross.',
     approach: 'Print the segmented PLA+ corpus, bond and finish the seams, install an epoxy-bonded threaded fitting, and hand paint the corpus before assembly with three nails as secondary restraints.',
     outcome: 'The crucifix was assembled and blessed on December 3, 2026, with permanent installation planned after additional curing.',
-    metrics: [['Corpus height', '~60 cm'], ['Corpus mass', '~1 kg'], ['Wall loops', '5']],
+    metrics: [['Overall crucifix height', '49 in / 4.1 ft'], ['Corpus height', '60 cm / 2 ft'], ['Original model scale', '200%'], ['Estimated corpus PLA mass', '~1.15 kg']],
     tags: ['3D printing', 'PLA+', 'Mechanical design', 'Epoxy bonding', 'Surface finishing', 'Hand painting'],
     keywords: 'crux sancta crucifix cross additive manufacturing design fabrication threaded fitting devotional'
   },
