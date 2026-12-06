@@ -2254,7 +2254,7 @@ kbd {
   aspect-ratio: 1 / 1;
   height: auto;
   object-fit: cover;
-  object-position: center 35%;
+  object-position: center 15%;
 }
 .hero-profile-copy { flex: 1; min-width: 0; container-type: inline-size; }
 .hero-profile-copy #hero-title {
