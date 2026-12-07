@@ -70,6 +70,7 @@
         <a href="#projects">Projects</a>
         <a href="#capabilities">Capabilities</a>
         <a href="#about">About</a>
+        <a href="#contact">Contact Me</a>
       </nav>
 
       <div class="header-actions">
@@ -97,6 +98,7 @@
       <a href="#projects">Projects</a>
       <a href="#capabilities">Capabilities</a>
       <a href="#about">About</a>
+      <a href="#contact">Contact Me</a>
       <button class="mobile-command command-trigger" type="button">Quick launch <span>⌘K</span></button>
     </nav>
   </header>
@@ -396,11 +398,31 @@
           </p>
           <div class="about-actions">
             <button class="button button--primary command-trigger" type="button">Launch a project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></button>
-            <a class="button button--secondary" href="https://github.com/jftomas747" target="_blank" rel="noopener noreferrer">View GitHub profile <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
     </section>
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow"><span></span> Contact</p>
+          <h2 id="contact-title">Get in touch.</h2>
+          <p>For professional inquiries, engineering collaborations, or questions about my projects, send me a message using the form.</p>
+        </div>
+        <form class="contact-form" id="contact-form" action="https://formspree.io/f/xkjbnerz" method="POST">
+          <div class="contact-fields">
+            <label>Name<input name="name" autocomplete="name" required maxlength="120" /></label>
+            <label>Email address<input type="email" name="email" autocomplete="email" required maxlength="254" /></label>
+          </div>
+          <label>Subject<input name="subject" required maxlength="200" /></label>
+          <label>Message<textarea name="message" rows="6" required maxlength="5000"></textarea></label>
+          <div hidden aria-hidden="true"><input name="_gotcha" tabindex="-1" autocomplete="off" /></div>
+          <button class="button button--primary" type="submit">Send message <span aria-hidden="true">→</span></button>
+          <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">

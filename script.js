@@ -197,7 +197,7 @@ if ('IntersectionObserver' in window && !reduceMotion.matches) {
 
 // Active section state in the desktop navigation.
 const navLinks = [...document.querySelectorAll('.desktop-nav a')];
-const observedSections = ['projects', 'capabilities', 'about']
+const observedSections = ['projects', 'capabilities', 'about', 'contact']
   .map((id) => document.getElementById(id))
   .filter(Boolean);
 
@@ -450,3 +450,28 @@ document.querySelectorAll('.command-key, .button-key').forEach((node) => {
 });
 
 document.getElementById('current-year').textContent = String(new Date().getFullYear());
+
+// Contact form: native POST fallback when JavaScript is unavailable.
+(() => {
+  const form = document.getElementById('contact-form');
+  const status = document.getElementById('contact-status');
+  if (!form || !status || !window.fetch) return;
+  const button = form.querySelector('button[type="submit"]');
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    button.disabled = true;
+    status.textContent = 'Sending your message…';
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' }
+      });
+      if (!response.ok) throw new Error('Submission failed');
+      form.reset();
+      status.textContent = 'Thank you. Your message has been sent.';
+    } catch (_) {
+      status.textContent = 'Unable to send your message. Please try again.';
+    } finally {
+      button.disabled = false;
+    }
+  });
+})();
